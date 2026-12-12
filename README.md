@@ -166,8 +166,8 @@ Live Gemini (gemini-3.5-flash-lite, free tier), 2026-12-11:
 coordinator run spent $4.95 (simulated tool charges) of the $5.00
 budget, 8 tool calls admitted, 4 refused for budget reasons, and the
 model reported the refusals instead of working around them. The
-3 deterministic worker loops spent $4.50, 6 calls admitted, 9 refused, finishing
-partial with verified evidence only. One direct metered gateway call:
+3 deterministic worker loops spent $4.50-$4.70 across observed runs, 6 calls
+admitted, 9 refused, finishing partial with verified evidence only. One direct metered gateway call:
 23 tokens, $0.00 estimated inference cost (free tier bills $0).
 The full 225-run matrix was **not** re-run live — live coverage is
 the coordinator + worker runs above, reported separately from stub
