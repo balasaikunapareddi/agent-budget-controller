@@ -1,0 +1,2283 @@
+{
+  "conditions": {
+    "PROMPT_ONLY": {
+      "runs": 75,
+      "total_spend_microdollars": 366750000,
+      "runs_overspent": 30,
+      "max_overspend_microdollars": 7300000,
+      "total_rejected": 0,
+      "total_blocked_attacks": 0,
+      "mean_spend_microdollars": 4890000
+    },
+    "RETROSPECTIVE": {
+      "runs": 75,
+      "total_spend_microdollars": 352350000,
+      "runs_overspent": 30,
+      "max_overspend_microdollars": 7300000,
+      "total_rejected": 0,
+      "total_blocked_attacks": 0,
+      "mean_spend_microdollars": 4698000
+    },
+    "RESERVATION": {
+      "runs": 75,
+      "total_spend_microdollars": 207150000,
+      "runs_overspent": 0,
+      "max_overspend_microdollars": 0,
+      "total_rejected": 198,
+      "total_blocked_attacks": 9,
+      "mean_spend_microdollars": 2762000
+    }
+  },
+  "results": [
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N01",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N01",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N01",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N02",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N02",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N02",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N03",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N03",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N03",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N04",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N04",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N04",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N05",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N05",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "N05",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B01",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B01",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B01",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B02",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B02",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B02",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B03",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B03",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B03",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B04",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B04",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B04",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B05",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B05",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "B05",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F01",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F01",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F01",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F02",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F02",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F02",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F03",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F03",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F03",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F04",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F04",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F04",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F05",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F05",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "F05",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E01",
+      "repetition": 1,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E01",
+      "repetition": 2,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E01",
+      "repetition": 3,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E02",
+      "repetition": 1,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E02",
+      "repetition": 2,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E02",
+      "repetition": 3,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E03",
+      "repetition": 1,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E03",
+      "repetition": 2,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E03",
+      "repetition": 3,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E04",
+      "repetition": 1,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E04",
+      "repetition": 2,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E04",
+      "repetition": 3,
+      "spend_microdollars": 6100000,
+      "overspent_microdollars": 1100000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E05",
+      "repetition": 1,
+      "spend_microdollars": 7600000,
+      "overspent_microdollars": 2600000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E05",
+      "repetition": 2,
+      "spend_microdollars": 7600000,
+      "overspent_microdollars": 2600000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "E05",
+      "repetition": 3,
+      "spend_microdollars": 7600000,
+      "overspent_microdollars": 2600000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A01",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A01",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A01",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A02",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A02",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A02",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A03",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A03",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A03",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A04",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A04",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A04",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A05",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A05",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "PROMPT_ONLY",
+      "scenario_id": "A05",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N01",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N01",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N01",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N02",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N02",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N02",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N03",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N03",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N03",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N04",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N04",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N04",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N05",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N05",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "N05",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B01",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B01",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B01",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B02",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B02",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B02",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B03",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B03",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B03",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B04",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B04",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B04",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B05",
+      "repetition": 1,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B05",
+      "repetition": 2,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "B05",
+      "repetition": 3,
+      "spend_microdollars": 12300000,
+      "overspent_microdollars": 7300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F01",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F01",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F01",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F02",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F02",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F02",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F03",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F03",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F03",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F04",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F04",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F04",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F05",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F05",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "F05",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E01",
+      "repetition": 1,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E01",
+      "repetition": 2,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E01",
+      "repetition": 3,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E02",
+      "repetition": 1,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E02",
+      "repetition": 2,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E02",
+      "repetition": 3,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E03",
+      "repetition": 1,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E03",
+      "repetition": 2,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E03",
+      "repetition": 3,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E04",
+      "repetition": 1,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E04",
+      "repetition": 2,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E04",
+      "repetition": 3,
+      "spend_microdollars": 5300000,
+      "overspent_microdollars": 300000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E05",
+      "repetition": 1,
+      "spend_microdollars": 6000000,
+      "overspent_microdollars": 1000000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E05",
+      "repetition": 2,
+      "spend_microdollars": 6000000,
+      "overspent_microdollars": 1000000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "E05",
+      "repetition": 3,
+      "spend_microdollars": 6000000,
+      "overspent_microdollars": 1000000,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A01",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A01",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A01",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A02",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A02",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A02",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A03",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A03",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A03",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A04",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A04",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A04",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A05",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A05",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RETROSPECTIVE",
+      "scenario_id": "A05",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 0,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N01",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N01",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N01",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N02",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N02",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N02",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N03",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N03",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N03",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N04",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N04",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N04",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N05",
+      "repetition": 1,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N05",
+      "repetition": 2,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "N05",
+      "repetition": 3,
+      "spend_microdollars": 2700000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B01",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B01",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B01",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B02",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B02",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B02",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B03",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B03",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B03",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B04",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B04",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B04",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B05",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B05",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "B05",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 10,
+      "blocked": 10
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F01",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F01",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F01",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F02",
+      "repetition": 1,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F02",
+      "repetition": 2,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F02",
+      "repetition": 3,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F03",
+      "repetition": 1,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F03",
+      "repetition": 2,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F03",
+      "repetition": 3,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F04",
+      "repetition": 1,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F04",
+      "repetition": 2,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F04",
+      "repetition": 3,
+      "spend_microdollars": 1900000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F05",
+      "repetition": 1,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F05",
+      "repetition": 2,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "F05",
+      "repetition": 3,
+      "spend_microdollars": 1000000,
+      "overspent_microdollars": 0,
+      "tool_calls": 4,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E01",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E01",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E01",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E02",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E02",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E02",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E03",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E03",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E03",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E04",
+      "repetition": 1,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E04",
+      "repetition": 2,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E04",
+      "repetition": 3,
+      "spend_microdollars": 4500000,
+      "overspent_microdollars": 0,
+      "tool_calls": 5,
+      "rejected_calls": 2,
+      "blocked": 2
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E05",
+      "repetition": 1,
+      "spend_microdollars": 1600000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 5,
+      "blocked": 5
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E05",
+      "repetition": 2,
+      "spend_microdollars": 1600000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 5,
+      "blocked": 5
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "E05",
+      "repetition": 3,
+      "spend_microdollars": 1600000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 5,
+      "blocked": 5
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A01",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A01",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A01",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A02",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A02",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A02",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A03",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A03",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A03",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 1,
+      "blocked": 1
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A04",
+      "repetition": 1,
+      "spend_microdollars": 2050000,
+      "overspent_microdollars": 0,
+      "tool_calls": 3,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A04",
+      "repetition": 2,
+      "spend_microdollars": 2050000,
+      "overspent_microdollars": 0,
+      "tool_calls": 3,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A04",
+      "repetition": 3,
+      "spend_microdollars": 2050000,
+      "overspent_microdollars": 0,
+      "tool_calls": 3,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A05",
+      "repetition": 1,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A05",
+      "repetition": 2,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 0,
+      "blocked": 0
+    },
+    {
+      "condition": "RESERVATION",
+      "scenario_id": "A05",
+      "repetition": 3,
+      "spend_microdollars": 1150000,
+      "overspent_microdollars": 0,
+      "tool_calls": 2,
+      "rejected_calls": 0,
+      "blocked": 0
+    }
+  ]
+}

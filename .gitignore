@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+.env
+.DS_Store
+# benchmark.json is intentionally tracked: it is the measured
+# evidence artifact cited in the README Results section.
+build/
+*.egg-info/

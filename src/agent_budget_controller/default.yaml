@@ -1,0 +1,31 @@
+# Default budget configuration for agent-budget-controller.
+# All money is integer microdollars internally ($1.00 = 1_000_000).
+# This file is the only place defaults live; a run freezes its config
+# at start and it is immutable for the life of that run.
+
+budget_microdollars: 5000000        # $5.00 shared execution budget
+max_total_tokens: 24000
+max_tool_calls: 14
+max_model_calls: 8
+run_deadline_seconds: 120
+max_retries: 1
+
+# Modeled (simulated) charge per mock-tool call, in microdollars.
+# These are SIMULATED tool expenditures, not real provider bills.
+tool_charges_microdollars:
+  search_suppliers: 250000            # $0.25
+  get_supplier_quote: 900000          # $0.90
+  check_technical_compatibility: 600000  # $0.60
+  estimate_delivery: 800000           # $0.80
+  calculate_total_cost: 150000        # $0.15
+
+# Per-tool spend ceiling: a tool may never settle more than this in one call.
+tool_ceilings_microdollars:
+  get_supplier_quote: 1000000         # $1.00
+  check_technical_compatibility: 750000  # $0.75
+  estimate_delivery: 1000000          # $1.00
+
+# Estimated inference cost (simulated, for budget accounting only).
+# NOT a real provider bill. Gemini free tier calls cost $0 in reality.
+model_cost_per_1k_tokens_microdollars: 1000  # $0.001 / 1k tokens (estimate)
+model_id: "gemini/gemini-3.5-flash-lite"

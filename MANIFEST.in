@@ -1,0 +1,2 @@
+recursive-include src *.yaml
+include README.md LICENSE benchmark.json

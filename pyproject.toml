@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-budget-controller"
+version = "0.1.0"
+description = "Deterministic execution-budget controller for AI agents: an industrial equipment sourcing assistant whose LLM coordinator and three deterministic worker loops can only spend what a SQLite ledger atomically reserves first, so a shared $5 budget can never be overspent by concurrent tool calls."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Bala Sai Kunapareddi" }]
+dependencies = [
+    "strands-agents>=1.0",
+    "litellm>=1.0",
+    "pydantic>=2",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[project.scripts]
+budget-demo = "agent_budget_controller.demo:main"
+budget-benchmark = "agent_budget_controller.cli:main"
+budget-inspect = "agent_budget_controller.cli:main"
+budget-report = "agent_budget_controller.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agent_budget_controller = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
